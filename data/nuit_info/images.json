@@ -1,0 +1,4173 @@
+[
+  {
+    "url": "https://www.nuitdelinfo.com/img/zoom.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/zoom.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_blanc.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo_n2i_blanc.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/clock-anim.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/clock-anim.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-n2i-2025.png",
+    "alt": "La Nuit de l'Info",
+    "title": "",
+    "width": "auto",
+    "height": "400",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-n2i-2025.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/btn-pdf.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/btn-pdf.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/btn-video.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/btn-video.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/btn-defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/btn-defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/arrow2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/arrow2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_blanc.svg",
+    "alt": "La Nuit de l'Info",
+    "title": "",
+    "width": "30",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo_n2i_blanc.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_brass.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_brass.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_bras2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_bras2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_bras1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_bras1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_etoiles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_etoiles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_soleil.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_soleil.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/nuit_0.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuit_0.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_color_moon.svg",
+    "alt": "",
+    "title": "",
+    "width": "50%",
+    "height": "auto",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo_n2i_color_moon.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/sujet_4.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sujet_4.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/sujet_3.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sujet_3.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/sujet_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sujet_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/sujet_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sujet_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/arrow1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/arrow1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_main.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_main.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_mec.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_mec.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_music1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_music1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_music2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_music2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_wifi1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_wifi1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_wifi2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_wifi2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_yes2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_yes2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_yes1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_yes1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/coding_0.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coding_0.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/arrow2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/arrow2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/jury_tete.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jury_tete.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/jury_bras2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jury_bras2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/jury_bras1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jury_bras1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/jury_0.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jury_0.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/jury_tel.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jury_tel.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/asujet_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/asujet_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/asujet_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/asujet_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/adefi_4.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/adefi_4.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/adefi_3.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/adefi_3.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/adefi_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/adefi_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/adefi_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/adefi_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ateam_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ateam_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ateam_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ateam_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/aprez_4.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aprez_4.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/aprez_3.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aprez_3.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/aprez_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aprez_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/aprez_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aprez_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_5.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_5.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_6.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_6.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_4.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_4.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_3.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_3.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_2.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/anim/ajury_1.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ajury_1.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2024.png",
+    "alt": "Affiche Nuit de l Info 2024",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2024.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2023.png",
+    "alt": "Affiche Nuit de l Info 2023",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2023.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2022.png",
+    "alt": "Affiche Nuit de l Info 2022",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2022.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/programmez-com-40.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com-40.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/viveris.svg",
+    "alt": "Veveris",
+    "title": "",
+    "width": "",
+    "height": "50",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/viveris.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2021.png",
+    "alt": "Affiche Nuit de l Info 2021",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2021.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/ovhLogoWhite.svg",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ovhLogoWhite.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/programmez-com-40.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com-40.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/viveris.svg",
+    "alt": "Veveris",
+    "title": "",
+    "width": "",
+    "height": "50",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/viveris.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2020.png",
+    "alt": "Affiche Nuit de l Info 2020",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2020.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/ovhLogoWhite.svg",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ovhLogoWhite.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/programmez-com-40.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com-40.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2019.png",
+    "alt": "Affiche Nuit de l Info 2019",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2019.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/ovhLogoWhite.svg",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ovhLogoWhite.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/viveris.svg",
+    "alt": "Veveris",
+    "title": "",
+    "width": "",
+    "height": "50",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/viveris.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/programmez-com-40.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com-40.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2018.png",
+    "alt": "Affiche Nuit de l Info 2018",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2018.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-ovh-40h.png",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-ovh-40h.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-viveris-blanc-50.png",
+    "alt": "Veveris",
+    "title": "",
+    "width": "",
+    "height": "50",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-viveris-blanc-50.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/programmez-com-40.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com-40.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-linux-mag.jpg",
+    "alt": "LinuxMag",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-linux-mag.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2017.png",
+    "alt": "Affiche Nuit de l Info 2017",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2017.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-ovh-40h.png",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-ovh-40h.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-viveris-blanc-50.png",
+    "alt": "Veveris",
+    "title": "",
+    "width": "",
+    "height": "50",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-viveris-blanc-50.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-linux-mag.jpg",
+    "alt": "LinuxMag",
+    "title": "",
+    "width": "",
+    "height": "40",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-linux-mag.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2016.png",
+    "alt": "Affiche Nuit de l Info 2016",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2016.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-renater.png",
+    "alt": "Renater",
+    "title": "",
+    "width": "110",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-renater.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/MSF.svg",
+    "alt": "Medecins Sans Frontieres",
+    "title": "",
+    "width": "100",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/MSF.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo-ovh-80.png",
+    "alt": "OVH",
+    "title": "",
+    "width": "80",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-ovh-80.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2015.png",
+    "alt": "Affiche Nuit de l Info 2015",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2015.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2014.png",
+    "alt": "Affiche Nuit de l Info 2014",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2014.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2013.png",
+    "alt": "Affiche Nuit de l Info 2013",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2013.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_ecoles.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_ecoles.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2012.png",
+    "alt": "Affiche Nuit de l Info 2012",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2012.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2011.png",
+    "alt": "Affiche Nuit de l Info 2011",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2011.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2010.png",
+    "alt": "Affiche Nuit de l Info 2010",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2010.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2009.png",
+    "alt": "Affiche Nuit de l Info 2009",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2009.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2008.png",
+    "alt": "Affiche Nuit de l Info 2008",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2008.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/affiche_2007.png",
+    "alt": "Affiche Nuit de l Info 2007",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/affiche_2007.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_participant.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_participant.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_group.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_villes.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_villes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/picto_info_defis.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/picto_info_defis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-inscription-equipe.png",
+    "alt": "Equipes",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-inscription-equipe.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-inscription-site.png",
+    "alt": "Sites",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-inscription-site.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-inscription-defi.png",
+    "alt": "Defis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-inscription-defi.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/abase.jpeg",
+    "alt": "abase",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/abase.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/abylsen.png",
+    "alt": "Abylsen",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/abylsen.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/accenture.png",
+    "alt": "Accenture",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/accenture.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/actimage.jpeg",
+    "alt": "actimage",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/actimage.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/activeeon.gif",
+    "alt": "activeeon",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/activeeon.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/activis.gif",
+    "alt": "activis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/activis.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/AFIA.png",
+    "alt": "AFIA",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/AFIA.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/AgileLaval.png",
+    "alt": "Agile Laval",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/AgileLaval.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/agixis.png",
+    "alt": "Agixis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/agixis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/airbus.png",
+    "alt": "airbus",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/airbus.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/airfrance.jpeg",
+    "alt": "airfrance",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/airfrance.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/akka.png",
+    "alt": "akka",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/akka.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/alithya.jpeg",
+    "alt": "alithya",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/alithya.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/alltech.png",
+    "alt": "Alltech",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/alltech.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/alluco.jpg",
+    "alt": "Alluco",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/alluco.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/alten.png",
+    "alt": "alten",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/alten.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Altran.png",
+    "alt": "Altran",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Altran.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ankama.png",
+    "alt": "ankama",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ankama.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/aoc.png",
+    "alt": "aoc",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aoc.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/aprogsys.png",
+    "alt": "aprogsys",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aprogsys.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/apside.png",
+    "alt": "apside",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/apside.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Arduinova.png",
+    "alt": "Arduinova",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Arduinova.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/arhsdev.png",
+    "alt": "Arhsdev",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/arhsdev.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/asi.png",
+    "alt": "ASI",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/asi.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/asobo.png",
+    "alt": "asobo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/asobo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/atos.jpg",
+    "alt": "atos",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/atos.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ausy.png",
+    "alt": "ausy",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ausy.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/aubay.png",
+    "alt": "aubay",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/aubay.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/AXA.png",
+    "alt": "AXA",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/AXA.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Axopen.png",
+    "alt": "Axopen",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Axopen.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/azurmobile.jpeg",
+    "alt": "azurmobile",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/azurmobile.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/BDE-epita.png",
+    "alt": "BDE-epita",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/BDE-epita.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/beampulse.jpeg",
+    "alt": "beampulse",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/beampulse.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/bim.png",
+    "alt": "bim",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/bim.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/bluage.png",
+    "alt": "bluage",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/bluage.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/bluestech.png",
+    "alt": "Blues Tech",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/bluestech.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/boost.jpg",
+    "alt": "boost",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/boost.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/BPO.png",
+    "alt": "Banque Populaire Occitanie",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/BPO.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/c_line_design.png",
+    "alt": "C.line Design",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/c_line_design.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CA-techno.png",
+    "alt": "Credit Agricole Technologies et Services",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CA-techno.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/camptocamp.png",
+    "alt": "Camp To Camp",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/camptocamp.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cashless.png",
+    "alt": "Cashless",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cashless.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cap_emploi.png",
+    "alt": "cap_emploi",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cap_emploi.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/capcod.png",
+    "alt": "Capcod",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/capcod.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/capgemini.png",
+    "alt": "CapGemini",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/capgemini.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cat-amania.png",
+    "alt": "Cat amania",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cat-amania.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/castelis.jpeg",
+    "alt": "castelis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/castelis.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/catalyseur.png",
+    "alt": "Le Catalyseur",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/catalyseur.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CCILozere.jpeg",
+    "alt": "CCI Lozere",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CCILozere.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cci_mulhouse.jpeg",
+    "alt": "CCI Mulhouse",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cci_mulhouse.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cdiscount.png",
+    "alt": "cdiscount",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cdiscount.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cesi.png",
+    "alt": "CESI",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cesi.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CGI.png",
+    "alt": "CGI",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CGI.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CNAM-grand-est.png",
+    "alt": "CNAM Grand Est",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CNAM-grand-est.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cirruseo.png",
+    "alt": "cirruseo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cirruseo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/chartres.png",
+    "alt": "Chartres Metropole Innovations Numeriques",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/chartres.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/cnil.png",
+    "alt": "cnil",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/cnil.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Coddity.png",
+    "alt": "Coddity",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Coddity.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CODE-TROOPERS.png",
+    "alt": "Code Troopers",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CODE-TROOPERS.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/connectingplace.png",
+    "alt": "connectingplace",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/connectingplace.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/coretechs.png",
+    "alt": "Core techs",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/coretechs.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/CRI.jpeg",
+    "alt": "CRI",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/CRI.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/logo_cs_group.png",
+    "alt": "CS",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo_cs_group.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Davidson.png",
+    "alt": "Davidson",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Davidson.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/dcp.jpeg",
+    "alt": "dcp",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/dcp.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/decathlon.png",
+    "alt": "Decathlon",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/decathlon.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/decath-techno.jpeg",
+    "alt": "Decathlon Technology",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/decath-techno.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Deville.png",
+    "alt": "Deville",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Deville.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/devweb.png",
+    "alt": "Dev'Web",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/devweb.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/digitalcommunication.jpg",
+    "alt": "digitalcommunication",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/digitalcommunication.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/digitale.jpg",
+    "alt": "digitale",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/digitale.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Divalto.png",
+    "alt": "Divalto",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Divalto.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/docapost.jpeg",
+    "alt": "docapost",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/docapost.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/dunod.jpeg",
+    "alt": "dunod",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/dunod.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/EPIsup.png",
+    "alt": "EPIsup",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/EPIsup.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ernst.png",
+    "alt": "ernst",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ernst.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ESIEA.png",
+    "alt": "ESIEA",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ESIEA.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/etena.jpg",
+    "alt": "etena",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/etena.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/etineo.png",
+    "alt": "Etineo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/etineo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/etudiantMS.png",
+    "alt": "etudiantMS",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/etudiantMS.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/euro.jpeg",
+    "alt": "euro",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/euro.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/EVA.jpg",
+    "alt": "EVA",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/EVA.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/evaluant.jpg",
+    "alt": "evaluant",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/evaluant.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/expertime.jpeg",
+    "alt": "expertime",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/expertime.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/FABSpace.jpeg",
+    "alt": "FAB Space",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/FABSpace.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/fealinx.png",
+    "alt": "Fealinx",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/fealinx.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/FI.png",
+    "alt": "Femmes ingenieures",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/FI.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/femmesnumeriques.jpg",
+    "alt": "femmesnumeriques",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/femmesnumeriques.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/finaxys.jpeg",
+    "alt": "finaxys",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/finaxys.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/fingerprint.jpg",
+    "alt": "fingerprint",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/fingerprint.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/fluoptics.jpeg",
+    "alt": "fluoptics",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/fluoptics.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/fondation_catalyses.jpg",
+    "alt": "fondation_catalyses",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/fondation_catalyses.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/FrenchTech.jpg",
+    "alt": "FrenchTech",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/FrenchTech.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/frimake.png",
+    "alt": "Frimake",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/frimake.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Gandi.jpg",
+    "alt": "Gandi",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Gandi.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/genapi.png",
+    "alt": "GenApi",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/genapi.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/google.png",
+    "alt": "google",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/google.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/gridpocket.png",
+    "alt": "Grid Pocket",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/gridpocket.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/HapplyBaseline.png",
+    "alt": "HapplyBaseline",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/HapplyBaseline.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/HARA.png",
+    "alt": "HARA Consulting",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/HARA.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/humancoder.jpeg",
+    "alt": "humancoder",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/humancoder.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ibisc.png",
+    "alt": "ibisc",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ibisc.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ibm.jpg",
+    "alt": "ibm",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ibm.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/inetum.jpeg",
+    "alt": "Inetium",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/inetum.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/infotel.png",
+    "alt": "infotel",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/infotel.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/3il_ingenieurs.jpeg",
+    "alt": "3IL Ingenieurs",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/3il_ingenieurs.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/inria.png",
+    "alt": "inria",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/inria.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/insa.png",
+    "alt": "insa",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/insa.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/intechinfo.jpg",
+    "alt": "intechinfo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/intechinfo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Ippon.png",
+    "alt": "IPPON",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Ippon.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/isics.png",
+    "alt": "isics",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/isics.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/iutACDI.jpeg",
+    "alt": "IUT ACDI",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/iutACDI.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/IUT-eiffel.png",
+    "alt": "IUT Gustave Eiffel",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/IUT-eiffel.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/iteracode.png",
+    "alt": "Iteracode",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/iteracode.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/IZYSTUD.png",
+    "alt": "IZYSTUD",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/IZYSTUD.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/JobOpportunIT.png",
+    "alt": "Job Opportu'IT",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/JobOpportunIT.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/jump.gif",
+    "alt": "jump",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/jump.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/kimeria.png",
+    "alt": "Kimeria",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/kimeria.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/LAB.png",
+    "alt": "LAB",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/LAB.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/labHidouille.png",
+    "alt": "LAB Hidouille",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/labHidouille.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/LCL.jpg",
+    "alt": "LCL",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/LCL.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/adeo_leroy.png",
+    "alt": "Leroy Merlin",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/adeo_leroy.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/logo-linux-mag.jpg",
+    "alt": "Linux Mag",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-linux-mag.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Lisio.png",
+    "alt": "Lisio",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Lisio.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/logica.png",
+    "alt": "logica",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logica.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/logilab.png",
+    "alt": "logilab",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logilab.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/lyreco.jpg",
+    "alt": "Lyreco",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/lyreco.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/MAIF.png",
+    "alt": "MAIF",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/MAIF.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/maltem.png",
+    "alt": "maltem",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/maltem.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/manuloc.png",
+    "alt": "Manuloc",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/manuloc.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/mapsIT.png",
+    "alt": "maps IT",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/mapsIT.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/maryposa.png",
+    "alt": "Maryposa",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/maryposa.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/mgate.png",
+    "alt": "mgate",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/mgate.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/miageconnection.png",
+    "alt": "miageconnection",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/miageconnection.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/microsoft.jpeg",
+    "alt": "microsoft",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/microsoft.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/mipih.png",
+    "alt": "Mipih",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/mipih.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/mobilead.png",
+    "alt": "mobilead",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/mobilead.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/modis.jpeg",
+    "alt": "modis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/modis.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/MSF.png",
+    "alt": "MSF",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/MSF.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/multiweb.png",
+    "alt": "multi web",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/multiweb.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/my-support.png",
+    "alt": "My support",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/my-support.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/nagarro.png",
+    "alt": "Nagarro",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nagarro.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/neosoft.png",
+    "alt": "Neo Soft",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/neosoft.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/norsys.jpeg",
+    "alt": "Norsys",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/norsys.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/nuxit.png",
+    "alt": "nuxit",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/nuxit.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/open.png",
+    "alt": "open",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/open.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/openplug.png",
+    "alt": "openplug",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/openplug.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/opensource.jpeg",
+    "alt": "opensource",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/opensource.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/optimData.png",
+    "alt": "OptimData",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/optimData.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/oracle.jpg",
+    "alt": "oracle",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/oracle.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/logo-ovh-h.png",
+    "alt": "OVH",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/logo-ovh-h.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/outscale.png",
+    "alt": "outscale",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/outscale.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/oxalide.png",
+    "alt": "oxalide",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/oxalide.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/oxyl.png",
+    "alt": "Oxyl",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/oxyl.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/pascaline.jpg",
+    "alt": "pascaline",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/pascaline.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/pictime.png",
+    "alt": "Pictime",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/pictime.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Pit.png",
+    "alt": "Pit",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Pit.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/process.png",
+    "alt": "process",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/process.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/propolis.png",
+    "alt": "propolis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/propolis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/protection_civile.png",
+    "alt": "protection_civile",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/protection_civile.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/proxiad.png",
+    "alt": "Proxiad",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/proxiad.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/proxim.png",
+    "alt": "Proxym Group",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/proxim.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/proxym_it.jpg",
+    "alt": "proxym_it",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/proxym_it.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/puissancee.png",
+    "alt": "puissancee",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/puissancee.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/programmez-com.jpg",
+    "alt": "Programmez.com",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/programmez-com.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/pvdf.jpg",
+    "alt": "pvdf",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/pvdf.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/pwc.png",
+    "alt": "PWC",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/pwc.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/python.png",
+    "alt": "python",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/python.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/QimInfo.png",
+    "alt": "Qiminfo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/QimInfo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/quadra.png",
+    "alt": "quadra",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/quadra.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/R2DEVOPS.png",
+    "alt": "R2DEVOPS",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/R2DEVOPS.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/RadioKing.png",
+    "alt": "Radio King",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/RadioKing.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/redlab.png",
+    "alt": "Red Lab",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/redlab.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/regionmidipyrenes.png",
+    "alt": "regionmidipyrenes",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/regionmidipyrenes.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/renatic.jpg",
+    "alt": "renatic",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/renatic.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Richatt.png",
+    "alt": "Richatt",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Richatt.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/rgpd.png",
+    "alt": "RGPD Express",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/rgpd.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/SALVIA.png",
+    "alt": "SALVIA",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/SALVIA.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/SAP.png",
+    "alt": "SAP",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/SAP.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/semia.jpg",
+    "alt": "semia",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/semia.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sensio_labs.png",
+    "alt": "sensio_labs",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sensio_labs.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/septeo.png",
+    "alt": "Septeo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/septeo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/SFEIR.jpeg",
+    "alt": "sfeir",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/SFEIR.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/shine.jpeg",
+    "alt": "shine",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/shine.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/SI4P.png",
+    "alt": "SI4P",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/SI4P.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sii.gif",
+    "alt": "sii",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sii.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/simplon.png",
+    "alt": "Simplon",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/simplon.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/smartesting.jpg",
+    "alt": "smartesting",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/smartesting.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/smile.png",
+    "alt": "Smile",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/smile.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sodimas.jpeg",
+    "alt": "sodimas",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sodimas.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/soft-at-home.jpeg",
+    "alt": "soft-at-home",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/soft-at-home.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/softeam.jpg",
+    "alt": "softeam",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/softeam.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sogeti.png",
+    "alt": "Sogeti",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sogeti.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/solinest.jpg",
+    "alt": "solinest",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/solinest.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sopra.jpeg",
+    "alt": "Sopra Steria",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sopra.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/spider.jpg",
+    "alt": "spider",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/spider.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sqli.jpeg",
+    "alt": "sqli",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sqli.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ssi.jpg",
+    "alt": "ssi",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ssi.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/SUN.jpg",
+    "alt": "SUN",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/SUN.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/supralog.png",
+    "alt": "Supralog",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/supralog.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/surfrider.png",
+    "alt": "SurfRider",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/surfrider.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/symfony.png",
+    "alt": "symfony",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/symfony.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/syntec.jpg",
+    "alt": "syntec",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/syntec.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/sysml.jpeg",
+    "alt": "sysml",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/sysml.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/tech_strat.png",
+    "alt": "tech_strat",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/tech_strat.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/temesis.png",
+    "alt": "temesis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/temesis.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/thales.jpg",
+    "alt": "thales",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/thales.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/thiais.jpg",
+    "alt": "Ville de Thiais",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/thiais.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/toolpad.png",
+    "alt": "Toolpad",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/toolpad.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/toucan.png",
+    "alt": "Toucan Toco",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/toucan.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ubisoft.png",
+    "alt": "Ubisoft Bordeaux",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ubisoft.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/UHA-4-0.png",
+    "alt": "UHA-4-0",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/UHA-4-0.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/umanis.gif",
+    "alt": "umanis",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/umanis.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/uppa.png",
+    "alt": "universite de pau et des pays de l adour",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/uppa.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/usharesoft.png",
+    "alt": "UShareSoft",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/usharesoft.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ValSoftware.png",
+    "alt": "val software",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ValSoftware.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/virado.png",
+    "alt": "virado",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/virado.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/veep.png",
+    "alt": "Veep.ai",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/veep.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/visov_logo.png",
+    "alt": "visov_logo",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/visov_logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/Viveris3.jpg",
+    "alt": "viveris",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/Viveris3.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/vix.png",
+    "alt": "vix",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/vix.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/VMW.png",
+    "alt": "VMWare",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/VMW.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/vulog.jpg",
+    "alt": "vulog",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/vulog.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/w3c_home.png",
+    "alt": "w3c_home",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/w3c_home.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/wai.png",
+    "alt": "wai",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/wai.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/weecop.png",
+    "alt": "weecop",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/weecop.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/wikimedia.jpeg",
+    "alt": "Wikimedia",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/wikimedia.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/winamax.jpeg",
+    "alt": "winamax",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/winamax.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/wrigley.gif",
+    "alt": "wrigley",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/wrigley.gif"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/yeswedev.png",
+    "alt": "Yes We Dev",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/yeswedev.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/zenika.png",
+    "alt": "zenika",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/zenika.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/sponsors/entreprises/ziwit.png",
+    "alt": "Ziwit",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/ziwit.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-faq-2.png",
+    "alt": "FAQ Etudiants",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-faq-2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-faq-2.png",
+    "alt": "FAQ sites",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-faq-2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/menu-faq-2.png",
+    "alt": "FAQ partenaires",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/menu-faq-2.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/discord_N2I.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/discord_N2I.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/facebook_N2I.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/facebook_N2I.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/style/contact_N2I.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/contact_N2I.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/pdf.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/pdf.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/comm.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "local_path": "data/nuit_info/images/comm.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/32/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/504/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/323/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/366/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/473/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/350/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/499/logos/",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/491/logos/",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/409/logos/",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/272/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/307/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/404/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/512/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/408/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/486/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/501/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/479/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/448/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/494/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/496/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/472/logos/",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/473/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/509/logos/",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/483/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/466/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/502/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/488/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/378/logos/logo.jpeg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpeg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/320/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/474/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/511/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/382/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/505/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/485/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/471/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/513/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/500/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/466/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/513/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/508/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/468/logos/logo.png",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.png"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/uploads/partenaires/467/logos/logo.jpg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "local_path": "data/nuit_info/images/logo.jpg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/zoom.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/zoom.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_blanc.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/logo_n2i_blanc.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/clock-anim.svg",
+    "alt": "",
+    "title": "",
+    "width": "",
+    "height": "",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/clock-anim.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_color_moon.svg",
+    "alt": "",
+    "title": "",
+    "width": "auto",
+    "height": "100",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/logo_n2i_color_moon.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_title_color.svg",
+    "alt": "La Nuit de l'Info",
+    "title": "",
+    "width": "auto",
+    "height": "100",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/logo_n2i_title_color.svg"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/img/logo_n2i_blanc.svg",
+    "alt": "La Nuit de l'Info",
+    "title": "",
+    "width": "30",
+    "height": "30",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "local_path": "data/nuit_info/images/logo_n2i_blanc.svg"
+  }
+]

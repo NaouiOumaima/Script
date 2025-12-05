@@ -1,0 +1,24 @@
+
+RAPPORT D'EXTRACTION - NUIT DE L'INFO
+Date: 2025-12-05 00:46:04
+
+STATISTIQUES:
+- Pages scrapées: 3
+- Textes extraits: 230
+- Liens trouvés: 211
+- Images extraites: 464
+- PDFs trouvés: 19
+- Vidéos trouvées: 2
+- Boutons extraits: 4
+- Formulaires trouvés: 0
+
+FICHIERS GÉNÉRÉS:
+- data/nuit_info/complete_data.json (données complètes)
+- data/nuit_info/texts.json
+- data/nuit_info/links.json
+- data/nuit_info/images.json (+ images téléchargées dans /images/)
+- data/nuit_info/pdfs.json (+ PDFs téléchargés dans /pdfs/)
+- data/nuit_info/videos.json
+- data/nuit_info/buttons.json
+- data/nuit_info/forms.json
+        

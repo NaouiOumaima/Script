@@ -1,0 +1,43 @@
+[
+  {
+    "type": "link_button",
+    "text": "Connexion",
+    "href": "https://www.nuitdelinfo.com/inscription/login",
+    "classes": [
+      "bouton",
+      "btnLink"
+    ],
+    "source_url": "https://www.nuitdelinfo.com/"
+  },
+  {
+    "type": "link_button",
+    "text": "Connexion",
+    "href": "https://www.nuitdelinfo.com/inscription/login",
+    "classes": [
+      "bouton",
+      "btnLink"
+    ],
+    "source_url": "https://www.nuitdelinfo.com/"
+  },
+  {
+    "type": "link_button",
+    "text": "Défis 2025",
+    "href": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [
+      "bouton2",
+      "btnLink"
+    ],
+    "source_url": "https://www.nuitdelinfo.com/"
+  },
+  {
+    "type": "button",
+    "text": "Toggle navigation",
+    "classes": [
+      "navbar-toggle",
+      "collapsed"
+    ],
+    "id": "",
+    "onclick": "",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste"
+  }
+]

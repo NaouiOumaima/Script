@@ -1,0 +1,1964 @@
+[
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "",
+    "title": "Afficher le compteur en plein ecran",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "zoom"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "✕",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "close"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#home",
+    "text": "",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-home",
+      "active"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit",
+    "text": "",
+    "title": "La Nuit",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-lanuit"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_passees",
+    "text": "",
+    "title": "Les Nuits Passées",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-lanuit_passees"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "",
+    "title": "Inscription",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-inscription"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#sponsors",
+    "text": "",
+    "title": "Sponsors",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-sponsors"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "",
+    "title": "FAQ",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-faq"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#contact",
+    "text": "",
+    "title": "Contact",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "nav-contact"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor1",
+    "text": "",
+    "title": "Home",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "Inscription",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2025/LaNuitDeLInfo2025-Sujet.pdf",
+    "text": "Sujet 2025",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=9dbJ5VdzITM",
+    "text": "Vidéo 2025",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "video"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "text": "Défis 2025",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit",
+    "text": "",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "down"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "✕",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "close"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#home",
+    "text": "",
+    "title": "La Nuit de l'Info",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "pullLeft",
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit",
+    "text": "La NuitDescription, règles du jeu et concepts. Les Nuits passées...",
+    "title": "La Nuit",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-lanuit"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "InscriptionInscription des équipes, des sites, et des défis",
+    "title": "Inscription",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-inscription"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#sponsors",
+    "text": "PartenairesEntreprises soutenant/sponsorisant la Nuit de l'Info",
+    "title": "Sponsors",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-sponsors"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQToutes les réponses aux questions sur les défis, les équipes et les partenariats",
+    "title": "FAQ",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-faq"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#contact",
+    "text": "ContactInfos contacts, réseaux sociaux et documents de communication",
+    "title": "Contact",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-contact"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/",
+    "text": "(WIKI)Le Wiki de la Nuit : autres informations techniques, listes des sites/équipes/défis, résultats...",
+    "title": "Le Wiki de la Nuit (info techniques, etc...)",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "nav-wiki",
+      "tooltip",
+      "jaune"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor",
+    "text": "",
+    "title": "Menu",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "aburger"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2",
+    "text": "",
+    "title": "La Nuit",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-1",
+    "text": "",
+    "title": "La Nuit - Objectifs",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-2",
+    "text": "",
+    "title": "La Nuit - Regles du jeu",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_concepts_sujet",
+    "text": "sujet",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_concepts_defis",
+    "text": "défis",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ],
+    "content_type": "challenge"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_concepts_equipes",
+    "text": "équipes",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_concepts_jurys",
+    "text": "jurys",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit_concepts_prez",
+    "text": "travaux réalisés",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3",
+    "text": "",
+    "title": "La Nuit - Concepts",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3-1",
+    "text": "",
+    "title": "Un sujet commum",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3-2",
+    "text": "",
+    "title": "Des defis",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQ Défis",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "Proposer un défi",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3-3",
+    "text": "",
+    "title": "Des equipes",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQ Equipes",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "Participer",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "scrollTo"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3-4",
+    "text": "",
+    "title": "Des presentations",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-3-5",
+    "text": "",
+    "title": "Des jurys",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor2-4",
+    "text": "",
+    "title": "La Nuit - Les nuits passees",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2007",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2008",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2009",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2010",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2011",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2012",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2013",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2014",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2015",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2016",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2017",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2018",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2019",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2020",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2021",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2022",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2023",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "2024",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "selected"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "Prev",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "prev",
+      "inactive"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#0",
+    "text": "Next",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "next"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2024",
+    "text": "Le site de l'édition 2024",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2024/La%20Nuit%20de%20l%E2%80%99Info%202024.pdf",
+    "text": "Le sujet de l'édition 2024",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2023",
+    "text": "Le site de l'édition 2023",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2023/La_Nuit_de_l_Info_2023-Sujet.pdf",
+    "text": "Le sujet de l'édition 2023",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Xi9dOqV-u4I",
+    "text": "La vidéo de l'édition 2023",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "video"
+  },
+  {
+    "url": "https://www.programmez.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.viveris.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2022",
+    "text": "Le site de l'édition 2022",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/ni2022.pdf",
+    "text": "Le sujet de l'édition 2022",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.programmez.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.viveris.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2021",
+    "text": "Le site de l'édition 2021",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2021/la_nuit_de_l_info_2021_-_sujet.pdf",
+    "text": "Le sujet de l'édition 2021",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://youtu.be/QVe6KgqJTr0",
+    "text": "La vidéo de l'édition 2021",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.programmez.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2020",
+    "text": "Le site de l'édition 2020",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2020/La_Nuit_de_l_Info_2020-Sujet.pdf",
+    "text": "Le sujet de l'édition 2020",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.viveris.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.programmez.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2019",
+    "text": "Le site de l'édition 2019",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/2019/La_Nuit_de_l_Info_2019-Sujet.pdf",
+    "text": "Le sujet de l'édition 2019",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.viveris.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.programmez.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://boutique.ed-diamond.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2018",
+    "text": "Le site de l'édition 2018",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/sujets/sujet-N2I-2018.pdf",
+    "text": "Le sujet de l'édition 2018",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.viveris.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://boutique.ed-diamond.com/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2017",
+    "text": "Le site de l'édition 2017",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2017.pdf",
+    "text": "Le sujet de l'édition 2017",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.renater.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "http://www.msf.fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.ovh.com/fr/",
+    "text": "",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2016",
+    "text": "Le site de l'édition 2016",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2016.pdf",
+    "text": "Le sujet de l'édition 2016",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2015",
+    "text": "Le site de l'édition 2015",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2015.pdf",
+    "text": "Le sujet de l'édition 2015",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2014",
+    "text": "Le site de l'édition 2014",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i2014.pdf",
+    "text": "Le sujet de l'édition 2014",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2013",
+    "text": "Le site de l'édition 2013",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2013.pdf",
+    "text": "Le sujet de l'édition 2013",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2012",
+    "text": "Le site de l'édition 2012",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2012.pdf",
+    "text": "Le sujet de l'édition 2012",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2011",
+    "text": "Le site de l'édition 2011",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2011.pdf",
+    "text": "Le sujet de l'édition 2011",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2010",
+    "text": "Le site de l'édition 2010",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2010.pdf",
+    "text": "Le sujet de l'édition 2010",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2009",
+    "text": "Le site de l'édition 2009",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2009.pdf",
+    "text": "Le sujet de l'édition 2009",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2008",
+    "text": "Le site de l'édition 2008",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/_media/sujets:sujet_n2i_2008.pdf",
+    "text": "Le sujet de l'édition 2008",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [],
+    "content_type": "pdf"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/editions_precedentes:2007",
+    "text": "Le site de l'édition 2007",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor3",
+    "text": "",
+    "title": "Inscription",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#planning",
+    "text": "Voir toutes les dates du planning de la Nuit 2025",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQ",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/n2i/inscriptions/equipe",
+    "text": "Inscription",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/n2i/inscriptions/site",
+    "text": "Inscription",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/login",
+    "text": "Connexion",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "btnLink"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQ",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/inscription_defi/etape1",
+    "text": "Inscription",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/login",
+    "text": "Connexion",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton",
+      "btnLink"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "text": "Défis 2025",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton2",
+      "btnLink"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor35",
+    "text": "",
+    "title": "Planning de la Nuit",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor4",
+    "text": "",
+    "title": "Sponsors",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor5",
+    "text": "",
+    "title": "FAQ",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/faq/#qa_equipes",
+    "text": "FAQ participants",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/faq/#qa_sites",
+    "text": "FAQ sites",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/faq/#qa_defis",
+    "text": "FAQ défis",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "challenge"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor6",
+    "text": "",
+    "title": "contact",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": []
+  },
+  {
+    "url": "https://discord.gg/JpXAz7A",
+    "text": "Forum Discord",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "https://www.facebook.com/NuitDeLInfo",
+    "text": "Suivez-nous sur Facebook",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/nuitinfo/infos:contacts",
+    "text": "Envoyer un email",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/materiel_communication/presskit-NuitDeLInfo.pdf",
+    "text": "Téléchargez notre kit de presse",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ],
+    "content_type": "pdf"
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/charte",
+    "text": "Consulter",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "bouton"
+    ]
+  },
+  {
+    "url": "http://c.line-design.fr",
+    "text": "C.line Design",
+    "title": "C.line Design",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/",
+    "classes": [
+      "noTips"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription",
+    "text": "",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [
+      "navbar-brand"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/login",
+    "text": "Login",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/494",
+    "text": "Chat'bruti",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/505",
+    "text": "CVE Explorer — Visual Threat Intelligence Challenge",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/174",
+    "text": "Défi de la nuit 2025",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/487",
+    "text": "En trois dimensions",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/477",
+    "text": "Femmes et Informatique",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/499",
+    "text": "Formulaire augmenté",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/496",
+    "text": "ft_rube_goldberg",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/488",
+    "text": "Green it ! (IT)",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/513",
+    "text": "Green Optimizer : optimiser le site du défi national automatiquement",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/479",
+    "text": "Hair'gonomie",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/483",
+    "text": "Hidden Snake 📦",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/429",
+    "text": "Horizon Connecté",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/514",
+    "text": "IA Low-Cost pour améliorer l’accès aux services publics numériques",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/444",
+    "text": "L'ergonomie : simplifier pour mieux vivre.",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/484",
+    "text": "La Carte des Talents",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/502",
+    "text": "La faille la plus maligne",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/501",
+    "text": "La Ligue des Extensions : Manifestement à jour, open source et utile.",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/509",
+    "text": "La zerguèm de la nuit",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/500",
+    "text": "Le Coffre-Fort Documentaire Sûr et Intelligent (Module d'Extension)",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/491",
+    "text": "Le Formulaire de la Gloire",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://illicado.com/",
+    "text": "illicado",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/482",
+    "text": "Le web qui trace, sans traces",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/478",
+    "text": "Les femmes dans le numérique",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/511",
+    "text": "LifeCycle Tracker: Tracez le Cycle de Vie !",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/504",
+    "text": "Logiciel de pige",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/474",
+    "text": "MiniMind",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/503",
+    "text": "Nettoyez le web comme VOUS l’entendez !",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://trictrac.net/jeu-de-societe/brame",
+    "text": "un jeu de société de stratégie \"BRAME\"",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/485",
+    "text": "Oh les beaux boutons",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/453",
+    "text": "On veut du gros pixel ! ✨🎮👾🕹️",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/321",
+    "text": "Pitch",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/486",
+    "text": "Podium de concours",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/515",
+    "text": "Rafiq-AI",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/431",
+    "text": "Re-bienvenue au PHP",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/506",
+    "text": "Retour vers le passé : la douleur du web des années 2000.",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/508",
+    "text": "RSE by design",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/481",
+    "text": "Sésame ouvre-toi !",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/518",
+    "text": "StarConnect CMS",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/498",
+    "text": "STL Vision",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/473",
+    "text": "TruthBot",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/517",
+    "text": "Un CMS pour les contrôler tous !",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/510",
+    "text": "Un logo animé",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/475",
+    "text": "Visualisation Audio",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/inscription/defis/497",
+    "text": "🏆 Devenez le CTO de Votre Santé Posturale",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/inscription/defis/liste",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "",
+    "title": "Afficher le compteur en plein ecran",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "zoom"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "✕",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "close"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor1",
+    "text": "",
+    "title": "Home",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#subnav",
+    "text": "Défis / Partenaires",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "bouton",
+      "scrollTo",
+      "qa_defis",
+      "active"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#subnav",
+    "text": "Sites / Correspondants",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "bouton",
+      "scrollTo",
+      "qa_sites"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#subnav",
+    "text": "Etudiants / Equipes",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "bouton",
+      "scrollTo",
+      "qa_equipes"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/defis2019:archives",
+    "text": "cf.sujets 2019",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [],
+    "content_type": "challenge"
+  },
+  {
+    "url": "http://nuitdelinfo.com/nuitinfo/sites2019:start",
+    "text": "dokuwiki de la Nuit de l'Info",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": []
+  },
+  {
+    "url": "http://nuitdelinfo.com#lanuit",
+    "text": "sur cette page",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": []
+  },
+  {
+    "url": "http://www.nuitdelinfo.com/inscription",
+    "text": "http://www.nuitdelinfo.com/inscription",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [],
+    "content_type": "registration"
+  },
+  {
+    "url": "http://nuitdelinfo.com#lanuit",
+    "text": "sur cette page",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": []
+  },
+  {
+    "url": "http://nuitdelinfo.com#lanuit",
+    "text": "sur cette page",
+    "title": "",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": []
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#",
+    "text": "✕",
+    "title": "",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "close"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/index.php",
+    "text": "",
+    "title": "La Nuit de l'Info",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "pullLeft",
+      "scrollTo"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#lanuit",
+    "text": "La NuitDescription, règles du jeu et concepts. Les Nuits passées...",
+    "title": "La Nuit",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-lanuit"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#inscription",
+    "text": "InscriptionInscription des équipes, des sites, et des défis",
+    "title": "Inscription",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-inscription"
+    ],
+    "content_type": "registration"
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#sponsors",
+    "text": "PartenairesEntreprises soutenant/sponsorisant la Nuit de l'Info",
+    "title": "Sponsors",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-sponsors"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#faq",
+    "text": "FAQToutes les réponses aux questions sur les défis, les équipes et les partenariats",
+    "title": "FAQ",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-faq",
+      "active"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#contact",
+    "text": "ContactInfos contacts, réseaux sociaux et documents de communication",
+    "title": "Contact",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "scrollTo",
+      "tooltip",
+      "nav-contact"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com/nuitinfo/",
+    "text": "(WIKI)Le Wiki de la Nuit : autres informations techniques, listes des sites/équipes/défis, résultats...",
+    "title": "Le Wiki de la Nuit (info techniques, etc...)",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "nav-wiki",
+      "tooltip",
+      "jaune"
+    ]
+  },
+  {
+    "url": "https://www.nuitdelinfo.com#noanchor",
+    "text": "",
+    "title": "Menu",
+    "type": "internal",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "aburger"
+    ]
+  },
+  {
+    "url": "http://c.line-design.fr",
+    "text": "C.line Design",
+    "title": "C.line Design",
+    "type": "external",
+    "source_url": "https://www.nuitdelinfo.com/faq",
+    "classes": [
+      "noTips"
+    ]
+  }
+]

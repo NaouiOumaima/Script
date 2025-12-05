@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="27.363911mm"
+   height="28.194818mm"
+   viewBox="0 0 96.95874 99.902898"
+   id="svg5220"
+   version="1.1"
+   inkscape:version="0.92.2 5c3e80d, 2017-08-06"
+   sodipodi:docname="clock-anim.svg">
+  <defs
+     id="defs5222" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="5.6568544"
+     inkscape:cx="36.193962"
+     inkscape:cy="51.778849"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer3"
+     showgrid="false"
+     inkscape:window-width="1440"
+     inkscape:window-height="856"
+     inkscape:window-x="2"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:snap-global="false"
+     showguides="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:showpageshadow="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid17998"
+       originx="2945.3954"
+       originy="-919.37049" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5225">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="textes"
+     transform="translate(2945.3952,-33.08875)">
+    <circle
+       style="opacity:1;fill:#ffffff;fill-opacity:0.5;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path839"
+       cx="-2332.2122"
+       cy="-1756.2805"
+       r="3.1387818"
+       transform="rotate(-37.810804)" />
+    <circle
+       r="3.1387818"
+       cy="-1753.3508"
+       cx="-2320.4934"
+       id="circle841"
+       style="opacity:1;fill:#ffffff;fill-opacity:0.81600001;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       transform="rotate(-37.810804)" />
+    <circle
+       style="opacity:1;fill:#ffffff;fill-opacity:0.98799995;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="circle843"
+       cx="-2310.7668"
+       cy="-1747.2571"
+       r="3.1387818"
+       transform="rotate(-37.810804)" />
+    <circle
+       r="3.1387818"
+       cy="-1739.7571"
+       cx="-2302.6809"
+       id="circle845"
+       style="opacity:1;fill:#ffffff;fill-opacity:0.81600001;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       transform="rotate(-37.810804)" />
+    <circle
+       style="opacity:1;fill:#ffffff;fill-opacity:0.5;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="circle847"
+       cx="-2296.5872"
+       cy="-1730.1477"
+       r="3.1387818"
+       transform="rotate(-37.810804)" />
+    <circle
+       r="3.1387818"
+       cy="-1757.218"
+       cx="-2345.22"
+       id="circle849"
+       style="opacity:1;fill:#ffffff;fill-opacity:0.08627451;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       transform="rotate(-37.810804)" />
+    <circle
+       r="3.1387818"
+       cy="-1719.9524"
+       cx="-2293.0715"
+       id="circle851"
+       style="opacity:1;fill:#ffffff;fill-opacity:0.08800001;fill-rule:nonzero;stroke:none;stroke-width:0.47673872;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       transform="rotate(-37.810804)" />
+  </g>
+</svg>
